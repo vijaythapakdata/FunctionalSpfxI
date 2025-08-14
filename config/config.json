@@ -9,10 +9,19 @@
           "manifest": "./src/webparts/fluentiControls/FluentiControlsWebPart.manifest.json"
         }
       ]
+    },
+    "functional-understanding-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/functionalUnderstanding/FunctionalUnderstandingWebPart.js",
+          "manifest": "./src/webparts/functionalUnderstanding/FunctionalUnderstandingWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
-    "FluentiControlsWebPartStrings": "lib/webparts/fluentiControls/loc/{locale}.js"
+    "FluentiControlsWebPartStrings": "lib/webparts/fluentiControls/loc/{locale}.js",
+    "FunctionalUnderstandingWebPartStrings": "lib/webparts/functionalUnderstanding/loc/{locale}.js"
   }
 }

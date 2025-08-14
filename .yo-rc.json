@@ -1,12 +1,5 @@
 {
-  "@microsoft/generator-sharepoint": {
-    "plusBeta": false,
-    "isCreatingSolution": true,
-    "nodeVersion": "18.20.6",
-    "sdksVersions": {
-      "@microsoft/microsoft-graph-client": "3.0.2",
-      "@microsoft/teams-js": "2.24.0"
-    },
+  
     "version": "1.20.0",
     "libraryName": "spfx-training",
     "libraryId": "ea259218-dcf4-4e20-a976-b8fb2c31e4c7",
@@ -17,5 +10,5 @@
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
     "componentType": "webpart"
-  }
+  
 }
